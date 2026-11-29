@@ -1,0 +1,8 @@
+# 研报原文不上传（版权与合规）
+raw-reports/
+*.pdf
+
+# 系统文件
+.DS_Store
+Thumbs.db
+~$*
