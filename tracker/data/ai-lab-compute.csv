@@ -1,0 +1,23 @@
+﻿date,entity,metric,value,unit,source,source_level,note
+2025-03-31,Anthropic,季度收入,376,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2025-06-30,Anthropic,季度收入,787,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2025-09-30,Anthropic,季度收入,1382,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2025-12-31,Anthropic,季度收入,2040,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2026-03-31,Anthropic,季度收入,4731,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2026-06-30,Anthropic,季度收入,11555,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2026-09-30,Anthropic,季度收入,16956,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2025-03-31,Anthropic,季度算力与基础设施支出,944,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2025-06-30,Anthropic,季度算力与基础设施支出,1390,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2025-09-30,Anthropic,季度算力与基础设施支出,2047,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2025-12-31,Anthropic,季度算力与基础设施支出,2945,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2026-03-31,Anthropic,季度算力与基础设施支出,3387,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2026-06-30,Anthropic,季度算力与基础设施支出,5558,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2026-09-30,Anthropic,季度算力与基础设施支出,9863,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,招股书 Quarterly Results of Operations 表，未经审计
+2026-09-30,Anthropic,已承诺支出总额,900900,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,截至及晚于2026-09-30签订；几乎全部为算力与基础设施；含短期承诺和未开始的租赁
+2026-09-30,Anthropic,已承诺支出：未来12个月到期,70700,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,2026年10月至2027年9月
+2026-09-30,Anthropic,已承诺支出：2030年底前,451600,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,包含未来12个月部分
+2026-09-30,Anthropic,已承诺支出：可终止或附带条件,186200,百万美元,https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm,A,包含在总额中
+2027-12-31,OpenAI,预计算力付款,90000,百万美元,https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand,B,媒体估算，未经公司证实；至少值
+2028-12-31,OpenAI,预计算力付款（下限）,120000,百万美元,https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand,B,媒体估算，未经公司证实
+2028-12-31,OpenAI,预计算力付款（上限）,160000,百万美元,https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand,B,媒体估算，未经公司证实
+2026-12-31,OpenAI,预计现金消耗,45000,百万美元,https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts,B,The Information 2026-12-01 报道，引知情人士，未经公司证实

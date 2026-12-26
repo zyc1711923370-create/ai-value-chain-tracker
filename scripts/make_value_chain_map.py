@@ -23,13 +23,13 @@ LAYERS = [
     ("能源与数据中心", "算力需要多少电和地", ["电力与电网", "制冷与配电", "数据中心建设与运营"]),
 ]
 CROSS = ["资本与融资", "政策与地缘", "人才与供给"]
-FOOTNOTE = "资料来源：作者整理，分层参考摩根士丹利等机构的研究框架　　更新于 2026 年 11 月"
+FOOTNOTE = "资料来源：作者整理，分层参考 Morgan Stanley 等机构的研究框架　　更新于 2026 年 12 月"
 
 THEMES = {
     "light": dict(bg="#FFFFFF", ink="#11151C", body="#2A2F38", muted="#6B7380", faint="#8A93A1",
-                  rule="#E1E5EB", soft="#2E8C77", infra="#1F2C66"),
+                  rule="#E1E5EB", soft="#5E9CC6", soft_text="#2F7299", infra="#1E4566"),
     "dark": dict(bg="#0D1117", ink="#E6EDF3", body="#C9D1D9", muted="#9AA4B2", faint="#7D8796",
-                 rule="#262D37", soft="#4FB89E", infra="#8C9BEA"),
+                 rule="#262D37", soft="#AFCFE6", soft_text="#AFCFE6", infra="#5E9CC6"),
 }
 
 
@@ -60,12 +60,12 @@ def build(t):
             o.append(f'<line x1="200" y1="{y + rh}" x2="1000" y2="{y + rh}" stroke="{t["rule"]}" stroke-width="1"/>')
         y += rh
     bot = y
-    groups = ((top + 8, top + 3 * rh - 8, "软件与智能", "轻资产", t["soft"]),
-              (top + 3 * rh + 8, bot - 8, "物理基础设施", "重资产", t["infra"]))
-    for y0, y1, label, sub, color in groups:
+    groups = ((top + 8, top + 3 * rh - 8, "软件与智能", "轻资产", t["soft"], t["soft_text"]),
+              (top + 3 * rh + 8, bot - 8, "物理基础设施", "重资产", t["infra"], t["infra"]))
+    for y0, y1, label, sub, color, label_color in groups:
         mid = (y0 + y1) / 2
         o.append(f'<path d="M1020 {y0} H1032 V{y1} H1020" fill="none" stroke="{color}" stroke-width="1.5"/>')
-        o.append(f'<text x="1046" y="{mid - 4}" font-family="{SANS}" font-weight="700" font-size="15" fill="{color}">{label}</text>')
+        o.append(f'<text x="1046" y="{mid - 4}" font-family="{SANS}" font-weight="700" font-size="15" fill="{label_color}">{label}</text>')
         o.append(f'<text x="1046" y="{mid + 18}" font-family="{SANS}" font-size="12" fill="{t["muted"]}">{sub}</text>')
     ax = 140
     o.append(f'<text x="{ax}" y="{top + 14}" font-family="{SANS}" font-size="12" text-anchor="middle" fill="{t["muted"]}">用户与企业付费</text>')

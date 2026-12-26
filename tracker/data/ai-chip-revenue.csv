@@ -1,0 +1,37 @@
+﻿date,entity,metric,value,unit,source,source_level,note
+2025-01-26,NVIDIA,数据中心收入,35580,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2025-04-27,NVIDIA,数据中心收入,39112,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2025-07-27,NVIDIA,数据中心收入,41096,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2025-10-26,NVIDIA,数据中心收入,51215,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2026-01-25,NVIDIA,数据中心收入,62314,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2026-04-26,NVIDIA,数据中心收入,75246,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2026-07-26,NVIDIA,数据中心收入,89023,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2026-10-25,NVIDIA,数据中心收入,107610,百万美元,https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf,A,公司公布的季度数；日期为季度截止日
+2025-02-02,Broadcom,AI 半导体收入,4100,百万美元,https://www.sec.gov/Archives/edgar/data/1730168/000173016825000009/avgo-02022025x8kxex99.htm,A,CEO 在业绩新闻稿中公布，原文以十亿美元计、保留一位小数；不在财务报表内
+2025-05-04,Broadcom,AI 半导体收入,4400,百万美元,https://www.sec.gov/Archives/edgar/data/1730168/000173016825000061/avgo-05042025x8kxex99.htm,A,CEO 在业绩新闻稿中公布，原文以十亿美元计、保留一位小数；不在财务报表内；原文为“超过44亿美元”
+2025-08-03,Broadcom,AI 半导体收入,5200,百万美元,https://www.sec.gov/Archives/edgar/data/1730168/000173016825000094/avgo-08032025x8kxex99.htm,A,CEO 在业绩新闻稿中公布，原文以十亿美元计、保留一位小数；不在财务报表内
+2025-11-02,Broadcom,AI 半导体收入,6500,百万美元,https://finance.yahoo.com/quote/AVGO/earnings/AVGO-Q4-2025-earnings_call-382934.html,B,CEO 在业绩电话会上公布；新闻稿只写同比增长74%。用次年同期223亿美元、同比增长245%倒推为64.6亿，吻合
+2026-02-01,Broadcom,AI 半导体收入,8400,百万美元,https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/avgo-02012026x8kxex99.htm,A,CEO 在业绩新闻稿中公布，原文以十亿美元计、保留一位小数；不在财务报表内
+2026-05-03,Broadcom,AI 半导体收入,10800,百万美元,https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000051/avgo-05032026x8kxex99.htm,A,CEO 在业绩新闻稿中公布，原文以十亿美元计、保留一位小数；不在财务报表内
+2026-08-02,Broadcom,AI 半导体收入,16700,百万美元,https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm,A,CEO 在业绩新闻稿中公布，原文以十亿美元计、保留一位小数；不在财务报表内
+2026-11-01,Broadcom,AI 半导体收入,22300,百万美元,https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm,A,CEO 在业绩新闻稿中公布，原文以十亿美元计、保留一位小数；不在财务报表内
+2026-10-25,NVIDIA,同比增速（公司公布）,110,%,https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm,A,10-Q，Revenue by Market Platform 表
+2026-11-01,Broadcom,同比增速（公司公布）,245,%,https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm,A,新闻稿原文；用保留一位小数的收入计算为243%，差异来自四舍五入
+2024-12-28,AMD,数据中心收入,3859,百万美元,https://ir.amd.com/news-events/press-releases/detail/1276/amd-reports-fourth-quarter-and-full-year-2025-financial-results,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2025-03-29,AMD,数据中心收入,3674,百万美元,https://ir.amd.com/news-events/press-releases/detail/1257/amd-reports-second-quarter-2025-financial-results,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2025-06-28,AMD,数据中心收入,3240,百万美元,https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2025-09-27,AMD,数据中心收入,4341,百万美元,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/amdq32026earningsslidesf.htm,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2025-12-27,AMD,数据中心收入,5380,百万美元,https://ir.amd.com/news-events/press-releases/detail/1276/amd-reports-fourth-quarter-and-full-year-2025-financial-results,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2026-03-28,AMD,数据中心收入,5775,百万美元,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000072/amdq126earningsslidesfin.htm,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2026-06-27,AMD,数据中心收入,6718,百万美元,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/amdq32026earningsslidesf.htm,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2026-09-26,AMD,数据中心收入,8546,百万美元,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/amdq32026earningsslidesf.htm,A,公司公布的季度数；日期为季度截止日；包含服务器 CPU
+2025-02-01,Marvell,数据中心收入,1365.8,百万美元,https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/q426_8kx1312026ex-991.htm,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2025-05-03,Marvell,数据中心收入,1440.6,百万美元,https://investor.marvell.com/_assets/_4b2ef940d8378f4928a6a90255e70f76/marvell/news/2026-05-27_Marvell_Technology_Inc_Reports_First_Quarter_of_1023.pdf,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2025-08-02,Marvell,数据中心收入,1490.5,百万美元,https://www.sec.gov/Archives/edgar/data/1835632/000183563225000193/q326_8kx1112025ex-991.htm,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2025-11-01,Marvell,数据中心收入,1517.9,百万美元,https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133339/tm2630963d1_ex99-1.htm,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2026-01-31,Marvell,数据中心收入,1651.3,百万美元,https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/q426_8kx1312026ex-991.htm,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2026-05-02,Marvell,数据中心收入,1832.7,百万美元,https://investor.marvell.com/_assets/_4b2ef940d8378f4928a6a90255e70f76/marvell/news/2026-05-27_Marvell_Technology_Inc_Reports_First_Quarter_of_1023.pdf,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2026-08-01,Marvell,数据中心收入,2171.5,百万美元,https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133339/tm2630963d1_ex99-1.htm,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2026-10-31,Marvell,数据中心收入,2650.4,百万美元,https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133339/tm2630963d1_ex99-1.htm,A,公司公布的季度数；日期为季度截止日；包含 AI 以外的数据中心产品
+2026-09-26,AMD,同比增速（公司公布）,97,%,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/amdq32026earningsslidesf.htm,A,公司公布
+2026-10-31,Marvell,同比增速（公司公布）,75,%,https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133339/tm2630963d1_ex99-1.htm,A,公司公布

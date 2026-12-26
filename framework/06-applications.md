@@ -16,7 +16,7 @@ flowchart LR
     B --> U
     V --> U
     P --> U
-    classDef soft fill:#BCE5D9,stroke:#4F9F8B,color:#08352D
+    classDef soft fill:#AFCFE6,stroke:#5E9CC6,color:#14304A
     classDef ext fill:#F0F2F5,stroke:#8A93A1,color:#2E3440,stroke-dasharray:4 3
 ```
 

@@ -12,7 +12,7 @@ flowchart LR
     C[制冷与配电<br/>液冷、UPS、开关柜]:::infra --> DC
     B[数据中心建设与运营<br/>开发商、工程建设]:::infra --> DC
     DC --> CL[云与算力服务]:::ext
-    classDef infra fill:#2B3A80,stroke:#1B2552,color:#FFFFFF
+    classDef infra fill:#1E4566,stroke:#14304A,color:#FFFFFF
     classDef ext fill:#F0F2F5,stroke:#8A93A1,color:#2E3440,stroke-dasharray:4 3
 ```
 
@@ -21,7 +21,7 @@ flowchart LR
 | 环节 | 做什么 | 代表公司（初步，持续补充） |
 |---|---|---|
 | 电力与电网 | 发电设备、燃气轮机、变压器与电网接入 | GE Vernova、Bloom Energy |
-| 制冷与配电 | 液冷与风冷、不间断电源、配电设备 | Vertiv、伊顿、施耐德电气 |
+| 制冷与配电 | 液冷与风冷、不间断电源、配电设备 | Vertiv、Eaton、Schneider Electric |
 | 数据中心建设与运营 | 选址、建设、出租数据中心空间 | 待补充 |
 
 ## 核心指标
@@ -38,7 +38,7 @@ flowchart LR
 
 ## 参考研报
 
-- [摩根士丹利《Following AI's $1.6 trillion Money Trail》（2026-10-15）](../research-notes/2026-10-15-morgan-stanley-ai-money-trail.md)
+- [Morgan Stanley《Following AI's $1.6 trillion Money Trail》（2026-10-15）](../research-notes/2026-10-15-morgan-stanley-ai-money-trail.md)
 
 ## 更新记录
 

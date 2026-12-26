@@ -1,0 +1,147 @@
+﻿segment,date,entity,metric,value,unit,source,source_level,note
+设计,2025-10-26,NVIDIA,营业利润率,63.2,%,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/46a9c98c-87ae-40f5-acac-7d9264b18eb4.pdf,A,GAAP或当地会计准则；营业利润36010÷收入57006
+设计,2026-10-25,NVIDIA,营业利润率,66.9,%,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/46a9c98c-87ae-40f5-acac-7d9264b18eb4.pdf,A,GAAP或当地会计准则；营业利润77520÷收入115844
+设计,2025-11-02,Broadcom,营业利润率,41.7,%,https://investors.broadcom.com/node/64871/pdf,A,GAAP或当地会计准则；营业利润7508÷收入18015；含软件业务
+设计,2026-11-01,Broadcom,营业利润率,54.8,%,https://investors.broadcom.com/node/64871/pdf,A,GAAP或当地会计准则；营业利润19436÷收入35442；含软件业务
+设计,2025-09-27,AMD,营业利润率,14.1,%,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/amdq32026earningsslidesf.htm,A,GAAP或当地会计准则；营业利润约13亿美元，原文四舍五入
+设计,2026-09-26,AMD,营业利润率,20.9,%,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/amdq32026earningsslidesf.htm,A,GAAP或当地会计准则；营业利润约28亿美元，原文四舍五入
+设计软件,2025-09-30,Cadence,营业利润率,31.8,%,https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/,A,GAAP或当地会计准则；公司公布
+设计软件,2026-09-30,Cadence,营业利润率,26.2,%,https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/,A,GAAP或当地会计准则；公司公布
+制造,2025-09-30,TSMC,营业利润率,50.6,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,GAAP或当地会计准则；公司公布
+制造,2026-09-30,TSMC,营业利润率,58.7,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,GAAP或当地会计准则；公司公布
+设备,2025-09-28,ASML,营业利润率,32.8,%,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,GAAP或当地会计准则；公司公布
+设备,2026-09-27,ASML,营业利润率,44.4,%,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,GAAP或当地会计准则；公司公布
+网络,2025-09-30,Arista,营业利润率,42.4,%,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm,A,GAAP或当地会计准则；公司公布
+网络,2026-09-30,Arista,营业利润率,44.9,%,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm,A,GAAP或当地会计准则；公司公布
+组装,2025-09-30,Foxconn,营业利润率,3.43,%,https://statementdog.com/analysis/2317/earnings-calls/239,B,GAAP或当地会计准则；媒体整理公司法说会数据；官网公布年增0.40个百分点，吻合
+组装,2026-09-30,Foxconn,营业利润率,3.83,%,https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2153,A,GAAP或当地会计准则；公司公布
+组装,2025-09-30,Quanta,营业利润率,3.71,%,https://www.moneyweekly.com.tw/ArticleData/Info/article/261773/,B,GAAP或当地会计准则；媒体转述公司财报
+组装,2026-09-30,Quanta,营业利润率,2.89,%,https://www.moneyweekly.com.tw/ArticleData/Info/article/261773/,B,GAAP或当地会计准则；媒体转述公司财报
+存储,2024-12-31,SK hynix,营业利润率,41,%,https://news.skhynix.com/en/sk-hynix-announces-4q24-financial-results/,A,公司公布
+存储,2025-03-31,SK hynix,营业利润率,42,%,https://news.skhynix.com/en/q1-2026-business-results/,A,公司公布
+存储,2025-06-30,SK hynix,营业利润率,41,%,https://news.skhynix.com/en/q2-2026-business-results/,A,公司公布
+存储,2025-09-30,SK hynix,营业利润率,47,%,https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/,A,公司公布
+存储,2025-12-31,SK hynix,营业利润率,58,%,https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/,A,公司公布
+存储,2026-03-31,SK hynix,营业利润率,72,%,https://news.skhynix.com/en/q1-2026-business-results/,A,公司公布
+存储,2026-06-30,SK hynix,营业利润率,76,%,https://news.skhynix.com/en/q2-2026-business-results/,A,公司公布
+存储,2026-09-30,SK hynix,营业利润率,80,%,https://news.skhynix.com/en/q3-2026-business-results/,A,公司公布
+制造,2025-01,TSMC,月营收,293288,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-02,TSMC,月营收,260009,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-03,TSMC,月营收,285957,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-04,TSMC,月营收,349567,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-05,TSMC,月营收,320516,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-06,TSMC,月营收,263709,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-07,TSMC,月营收,323166,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-08,TSMC,月营收,335772,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-09,TSMC,月营收,330980,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-10,TSMC,月营收,367473,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-11,TSMC,月营收,343614,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2025-12,TSMC,月营收,335003,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2025,A,未经审计
+制造,2026-01,TSMC,月营收,401255,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-02,TSMC,月营收,317657,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-03,TSMC,月营收,415191,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-04,TSMC,月营收,410726,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-05,TSMC,月营收,416975,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-06,TSMC,月营收,442680,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-07,TSMC,月营收,467580,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-08,TSMC,月营收,514806,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-09,TSMC,月营收,511857,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-10,TSMC,月营收,586890,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2026-11,TSMC,月营收,561907,百万新台币,https://investor.tsmc.com/english/monthly-revenue/2026,A,未经审计
+制造,2025-09-30,TSMC,2nm 占晶圆收入,0,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2025-09-30,TSMC,3nm 占晶圆收入,23,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2025-09-30,TSMC,5nm 占晶圆收入,37,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2025-09-30,TSMC,7nm 占晶圆收入,14,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-06-30,TSMC,2nm 占晶圆收入,3,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-06-30,TSMC,3nm 占晶圆收入,30,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-06-30,TSMC,5nm 占晶圆收入,33,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-06-30,TSMC,7nm 占晶圆收入,11,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-09-30,TSMC,2nm 占晶圆收入,8,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-09-30,TSMC,3nm 占晶圆收入,33,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-09-30,TSMC,5nm 占晶圆收入,28,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-09-30,TSMC,7nm 占晶圆收入,10,%,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-03-31,TSMC,资本开支,11.1,十亿美元,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-06-30,TSMC,资本开支,15.7,十亿美元,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+制造,2026-09-30,TSMC,资本开支,13.84,十亿美元,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf,A,
+设备,2025-09-28,ASML,净销售额,7516,百万欧元,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2025-09-28,ASML,毛利率,51.6,%,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2025-12-31,ASML,净销售额,9718,百万欧元,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2025-12-31,ASML,毛利率,52.2,%,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2026-03-29,ASML,净销售额,8767,百万欧元,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2026-03-29,ASML,毛利率,53.0,%,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2026-06-28,ASML,净销售额,9326,百万欧元,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2026-06-28,ASML,毛利率,54.0,%,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2026-09-27,ASML,净销售额,11662,百万欧元,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2026-09-27,ASML,毛利率,57.5,%,https://investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0,A,
+设备,2026-12-31,ASML,净销售额指引下限,14200,百万欧元,https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm,A,公司指引，非实际值
+设备,2026-12-31,ASML,净销售额指引上限,15200,百万欧元,https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm,A,公司指引，非实际值
+存储,2026Q1,TrendForce,普通 DRAM 合约价环比下限,93,%,https://www.trendforce.com/presscenter/news/20260601-13070.html,B,事后统计
+存储,2026Q1,TrendForce,普通 DRAM 合约价环比上限,98,%,https://www.trendforce.com/presscenter/news/20260601-13070.html,B,事后统计
+存储,2026Q2,TrendForce,普通 DRAM 合约价环比下限,58,%,https://www.trendforce.com/presscenter/news/20260331-12995.html,B,预测
+存储,2026Q2,TrendForce,普通 DRAM 合约价环比上限,63,%,https://www.trendforce.com/presscenter/news/20260331-12995.html,B,预测
+存储,2026Q3,TrendForce,普通 DRAM 合约价环比下限,13,%,https://www.trendforce.com/presscenter/news/20260703-13134.html,B,预测
+存储,2026Q3,TrendForce,普通 DRAM 合约价环比上限,18,%,https://www.trendforce.com/presscenter/news/20260703-13134.html,B,预测
+存储,2026Q4,TrendForce,普通 DRAM 合约价环比下限,10,%,https://www.trendforce.com/presscenter/news/20260930-13258.html,B,预测；12月1日维持
+存储,2026Q4,TrendForce,普通 DRAM 合约价环比上限,15,%,https://www.trendforce.com/presscenter/news/20260930-13258.html,B,预测；12月1日维持
+存储,2027Q1,TrendForce,普通 DRAM 合约价环比下限,3,%,https://trendforce.com/presscenter/news/20261127-13327.html,B,预测；数值见原文配图，由 EE Times Japan 转述核对
+存储,2027Q1,TrendForce,普通 DRAM 合约价环比上限,8,%,https://trendforce.com/presscenter/news/20261127-13327.html,B,预测；数值见原文配图，由 EE Times Japan 转述核对
+封装,2024,TSMC,CoWoS 月产能估算下限,35000,片/月,https://www.trendforce.com/news/2024/12/13/news-tsmc-ramps-up-cowos-capacity-across-taiwan-projected-to-nearly-triple-by-2026/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布
+封装,2024,TSMC,CoWoS 月产能估算上限,35000,片/月,https://www.trendforce.com/news/2024/12/13/news-tsmc-ramps-up-cowos-capacity-across-taiwan-projected-to-nearly-triple-by-2026/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布
+封装,2025,TSMC,CoWoS 月产能估算下限,70000,片/月,https://www.trendforce.com/news/2026/08/05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/ ; https://www.trendforce.com/news/2025/12/08/news-tsmcs-cowos-l-s-reportedly-fully-booked-osat-partners-step-up-with-ases-cowop-in-focus/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布
+封装,2025,TSMC,CoWoS 月产能估算上限,80000,片/月,https://www.trendforce.com/news/2026/08/05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/ ; https://www.trendforce.com/news/2025/12/08/news-tsmcs-cowos-l-s-reportedly-fully-booked-osat-partners-step-up-with-ases-cowop-in-focus/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布
+封装,2026,TSMC,CoWoS 月产能估算下限,115000,片/月,https://www.trendforce.com/news/2026/04/16/news-tsmc-says-cowos-offers-industrys-largest-reticle-size-packaging-amid-intel-emib-rivalry-copos-advances/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布
+封装,2026,TSMC,CoWoS 月产能估算上限,140000,片/月,https://www.trendforce.com/news/2026/04/16/news-tsmc-says-cowos-offers-industrys-largest-reticle-size-packaging-amid-intel-emib-rivalry-copos-advances/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布
+封装,2027,TSMC,CoWoS 月产能估算下限,170000,片/月,https://www.trendforce.com/news/2026/04/16/news-tsmc-says-cowos-offers-industrys-largest-reticle-size-packaging-amid-intel-emib-rivalry-copos-advances/ ; https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布
+封装,2027,TSMC,CoWoS 月产能估算上限,227500,片/月,https://www.trendforce.com/news/2026/04/16/news-tsmc-says-cowos-offers-industrys-largest-reticle-size-packaging-amid-intel-emib-rivalry-copos-advances/ ; https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/,B,TrendForce 新闻汇总的机构估算，TSMC 不公布；2027上限为 Goldman Sachs 全年均值
+网络,2025-09-30,Arista,收入,2308.3,百万美元,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm,A,
+网络,2025-09-30,Arista,收入同比,27.5,%,https://sec-api.io/insights/arista-networks-anet-q3-2026-earnings-and-fy2027-outlook-sec-filing-analysis,B,
+网络,2025-12-31,Arista,收入,2488,百万美元,https://www.sec.gov/Archives/edgar/data/1596532/000159653226000010/ex991q425-earningsrelease.htm,A,
+网络,2025-12-31,Arista,收入同比,28.9,%,https://www.sec.gov/Archives/edgar/data/1596532/000159653226000010/ex991q425-earningsrelease.htm,A,
+网络,2026-03-31,Arista,收入,2709,百万美元,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000074/ex991q126-earningsrelease.htm,A,
+网络,2026-03-31,Arista,收入同比,35.1,%,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000074/ex991q126-earningsrelease.htm,A,
+网络,2026-06-30,Arista,收入,3036,百万美元,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000174/ex991q226-earningsrelease.htm,A,
+网络,2026-06-30,Arista,收入同比,37.7,%,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000174/ex991q226-earningsrelease.htm,A,
+网络,2026-09-30,Arista,收入,3657.6,百万美元,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm,A,
+网络,2026-09-30,Arista,收入同比,58.5,%,https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm,A,
+组装,2026-11,Foxconn,月营收,12607.97,亿新台币,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告；含手机、电脑等非 AI 业务
+组装,2026-11,Foxconn,月营收同比,49.33,%,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告
+组装,2026-11,Wistron,月营收,5608.67,亿新台币,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告；合并了 Wiwynn，两家不能相加
+组装,2026-11,Wistron,月营收同比,99.86,%,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告
+组装,2026-11,Quanta,月营收,3702.44,亿新台币,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告；含笔记本业务
+组装,2026-11,Quanta,月营收同比,91.89,%,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告
+组装,2026-11,Wiwynn,月营收,1715.66,亿新台币,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告；Wistron 的子公司
+组装,2026-11,Wiwynn,月营收同比,77.08,%,https://tw.news.yahoo.com/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BB%A011%E6%9C%88%E7%87%9F%E6%94%B6-%E7%B7%AF%E5%89%B5%E9%A6%96%E7%A0%B45%E5%8D%83%E5%84%84-055000349.html,B,媒体转述公司公告
+存储,2025-06-30,Samsung DS,营业利润率,1.4,%,https://news.samsung.com/nl/samsung-electronics-announces-second-quarter-2025-results,A,营业利润0.4÷收入27.9（万亿韩元）；含存储和代工
+存储,2025-09-30,Samsung DS,营业利润率,21.1,%,https://news.samsung.com/be_fr/samsung-electronics-announces-third-quarter-2025-results,A,营业利润7.0÷收入33.1（万亿韩元）；含存储和代工
+存储,2025-12-31,Samsung DS,营业利润率,37.3,%,https://www.koreatimes.co.kr/business/companies/20260129/samsung-electronics-posts-record-14-bil-in-operating-profit-for-q4-2025,B,营业利润16.4÷收入44.0（万亿韩元）；含存储和代工；媒体转述公司公告，与全年合计吻合
+存储,2026-03-31,Samsung DS,营业利润率,65.7,%,https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results,A,营业利润53.7÷收入81.7（万亿韩元）；含存储和代工
+存储,2026-06-30,Samsung DS,营业利润率,70.0,%,https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results,A,营业利润89.2÷收入127.5（万亿韩元）；含存储和代工
+存储,2026-09-30,Samsung DS,营业利润率,72.4,%,https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results,A,营业利润106.5÷收入147.1（万亿韩元）；含存储和代工
+存储,2025-08-28,Micron,营业利润率,32.3,%,https://micron.gcs-web.com/node/49861,A,GAAP；营业利润3654÷收入11315
+存储,2025-11-27,Micron,营业利润率,45.0,%,https://micron.gcs-web.com/node/49861,A,GAAP；营业利润6136÷收入13643
+存储,2026-02-26,Micron,营业利润率,67.6,%,https://micron.gcs-web.com/node/50671,A,GAAP；营业利润16135÷收入23860；营业利润=毛利17755−费用1620
+存储,2026-05-28,Micron,营业利润率,80.4,%,https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm,A,GAAP；营业利润33318÷收入41456
+存储,2026-09-03,Micron,营业利润率,80.7,%,https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm,A,GAAP；营业利润43751÷收入54229
+存储,2026-12-03,Micron,营业利润率,82.9,%,https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/2027-Q1-10-Q.pdf,A,GAAP；营业利润52763÷收入63613
+存储,2025Q3,SanDisk,营业利润率,7.6,%,https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results,A,GAAP；财季与自然季度相差数天；公司公布
+存储,2025Q4,SanDisk,营业利润率,35.2,%,https://www.businesswire.com/news/home/20260129642658/en,A,GAAP；财季与自然季度相差数天；营业利润1065÷收入3025
+存储,2026Q1,SanDisk,营业利润率,69.1,%,https://www.sec.gov/Archives/edgar/data/0002023554/000162828026053346/sndkq4-26ex991xpressrelease.htm,A,GAAP；财季与自然季度相差数天；营业利润4111÷收入5950
+存储,2026Q2,SanDisk,营业利润率,78.5,%,https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results,A,GAAP；财季与自然季度相差数天；公司公布
+存储,2026Q3,SanDisk,营业利润率,79.6,%,https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results,A,GAAP；财季与自然季度相差数天；公司公布
+存储,2025-06-30,Kioxia,营业利润率,13,%,https://ssl4.eir-parts.net/doc/285A/ir_material_for_fiscal_ym4/216829/00.pdf,A,IFRS；公司公布
+存储,2025-09-30,Kioxia,营业利润率,19,%,https://ssl4.eir-parts.net/doc/285A/ir_material_for_fiscal_ym4/216829/00.pdf,A,IFRS；公司公布
+存储,2025-12-31,Kioxia,营业利润率,26,%,https://ssl4.eir-parts.net/doc/285A/ir_material_for_fiscal_ym4/216829/00.pdf,A,IFRS；公司公布
+存储,2026-03-31,Kioxia,营业利润率,60,%,https://ssl4.eir-parts.net/doc/285A/ir_material_for_fiscal_ym4/216829/00.pdf,A,IFRS；公司公布
+存储,2026-06-30,Kioxia,营业利润率,72,%,https://ssl4.eir-parts.net/doc/285A/ir_material_for_fiscal_ym4/216829/00.pdf,A,IFRS；公司公布
+存储,2026-09-30,Kioxia,营业利润率,80,%,https://ssl4.eir-parts.net/doc/285A/ir_material_for_fiscal_ym4/216829/00.pdf,A,IFRS；公司公布
+存储,2026Q3,Samsung,DRAM 收入份额,37.8,%,https://www.trendforce.com/presscenter/news/20261201-13333.html,B,TrendForce 估算
+存储,2026Q3,SK hynix,DRAM 收入份额,28.7,%,https://www.trendforce.com/presscenter/news/20261201-13333.html,B,TrendForce 估算
+存储,2026Q3,Micron,DRAM 收入份额,20.6,%,https://www.trendforce.com/presscenter/news/20261201-13333.html,B,TrendForce 估算
+存储,2026,SK hynix,HBM 收入份额,45,%,https://www.trendforce.com/presscenter/news/20261224-13372.html,B,TrendForce 全年估算
+存储,2026,Samsung,HBM 收入份额,34,%,https://www.trendforce.com/presscenter/news/20261224-13372.html,B,TrendForce 全年估算
+存储,2026,Micron,HBM 收入份额,21,%,https://www.trendforce.com/presscenter/news/20261224-13372.html,B,TrendForce 全年估算
+存储,2026Q3,Samsung,NAND 收入份额,27.9,%,https://www.trendforce.com/presscenter/news/20261202-13336.html,B,TrendForce 估算
+存储,2026Q3,SK hynix,NAND 收入份额,17.6,%,https://www.trendforce.com/presscenter/news/20261202-13336.html,B,TrendForce 估算；原文只给收入177亿美元，按 Samsung 280亿美元对应27.9%换算
+存储,2026Q3,Kioxia,NAND 收入份额,15.0,%,https://www.trendforce.com/presscenter/news/20261202-13336.html,B,TrendForce 估算
+存储,2026Q3,Micron,NAND 收入份额,14.5,%,https://www.trendforce.com/presscenter/news/20261202-13336.html,B,TrendForce 估算
+存储,2026Q3,SanDisk,NAND 收入份额,11.0,%,https://www.trendforce.com/presscenter/news/20261202-13336.html,B,TrendForce 估算

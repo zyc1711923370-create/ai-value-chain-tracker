@@ -30,8 +30,8 @@ flowchart TB
     MO --> CL[云与算力服务]:::infra
     CL -->|资本开支| HW[半导体与硬件]:::infra
     CL -->|资本开支与租赁| EN[能源与数据中心]:::infra
-    classDef soft fill:#BCE5D9,stroke:#4F9F8B,color:#08352D
-    classDef infra fill:#2B3A80,stroke:#1B2552,color:#FFFFFF
+    classDef soft fill:#AFCFE6,stroke:#5E9CC6,color:#14304A
+    classDef infra fill:#1E4566,stroke:#14304A,color:#FFFFFF
     classDef ext fill:#F0F2F5,stroke:#8A93A1,color:#2E3440,stroke-dasharray:4 3
 ```
 

@@ -27,8 +27,9 @@
 
 ## 参考研报
 
-- [摩根士丹利《Following AI's $1.6 trillion Money Trail》（2026-10-15）](../research-notes/2026-10-15-morgan-stanley-ai-money-trail.md)
+- [Morgan Stanley《Following AI's $1.6 trillion Money Trail》（2026-10-15）](../research-notes/2026-10-15-morgan-stanley-ai-money-trail.md)
 
 ## 更新记录
 
+- 2026-12-26：四大科技巨头自由现金流已开始跟踪，图表见 [云与算力服务](03-cloud-compute.md#四大科技巨头自由现金流)
 - 2026-11-29：建立页面

@@ -25,6 +25,41 @@
 
 各层之间的资金流向和分层原则，见 [产业链总览](framework/00-overview.md)。
 
+## 最新数据
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/hyperscaler-capex-dark.png">
+  <img alt="四大科技巨头季度现金资本开支堆叠柱状图：2024年四季度723亿美元，2026年三季度2019亿美元" src="charts/hyperscaler-capex-light.png">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/hyperscaler-fcf-dark.png">
+  <img alt="四大科技巨头各自的季度自由现金流柱状图：2026年三季度 Amazon 负348亿美元，Alphabet负91亿美元，Meta负12亿美元，Microsoft 正186亿美元" src="charts/hyperscaler-fcf-light.png">
+</picture>
+
+以上两图的口径、解读与数据来源见 [云与算力服务](framework/03-cloud-compute.md#数据图表)。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/ai-chip-revenue-dark.png">
+  <img alt="四家AI芯片公司最新一季收入对比：NVIDIA 1076亿美元，Broadcom 223亿美元，AMD 85亿美元，Marvell 27亿美元" src="charts/ai-chip-revenue-light.png">
+</picture>
+
+口径、解读与数据来源见 [半导体与硬件](framework/02-semiconductors-hardware.md#数据图表)。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/semi-operating-margin-dark.png">
+  <img alt="半导体各环节公司营业利润率对比：Micron 83%，SK hynix 80%，Samsung DS 72%，NVIDIA 67%，TSMC 59%，Foxconn 3.8%，Quanta 2.9%" src="charts/semi-operating-margin-light.png">
+</picture>
+
+制造、设备、封装、存储、网络、组装的完整图表见 [半导体产业链追踪](framework/02a-semiconductor-chain.md)。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/ai-lab-compute-dark.png">
+  <img alt="Anthropic季度收入与算力支出柱状图：算力支出占收入比重从2025年一季度的251%降至2026年二季度的48%，三季度回升至58%" src="charts/ai-lab-compute-light.png">
+</picture>
+
+口径、解读与数据来源见 [模型层](framework/04-models.md#数据图表)。
+
 ## 追踪体系
 
 | 内容 | 说明 |
@@ -37,7 +72,13 @@
 
 ## 更新日志
 
-- 2026-11-29：项目建立；确定六层结构与横向主题；完成第一份研报拆解（摩根士丹利 AI 资金轨迹）；发布产业链全景图
+- 2026-12-26：新增半导体产业链追踪，覆盖八个环节
+- 2026-12-26：加入第一组追踪数据：四大科技巨头季度现金资本开支
+- 2026-12-26：加入四大科技巨头自由现金流
+- 2026-12-26：加入 NVIDIA、Broadcom、AMD、Marvell 芯片收入对比
+- 2026-12-26：加入 AI 公司算力账单
+- 2026-12-26：统一全仓库图表配色
+- 2026-11-29：项目建立；确定六层结构与横向主题；完成第一份研报拆解（Morgan Stanley AI 资金轨迹）；发布产业链全景图
 
 ## 研究方法
 
